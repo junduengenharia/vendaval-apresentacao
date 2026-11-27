@@ -390,3 +390,6 @@ footer {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Acessibilidade e impressão das apresentações */
+a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid #d97706;outline-offset:4px} .panel li,.group-box li{margin-bottom:10px;line-height:1.6} .panel a{overflow-wrap:anywhere} .illustration{flex-direction:column} button.btn{font:inherit;cursor:pointer;border:0} @media print{.site-header nav,.presentation-nav,.card-actions{display:none!important}body{background:white!important;color:black!important}.panel,.info-box,.group-box{box-shadow:none!important;break-inside:avoid;border:1px solid #bbb}.hero,.info-grid{display:block}.illustration{display:none!important}a{color:black!important}main{max-width:none!important}}
